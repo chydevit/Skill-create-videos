@@ -5,6 +5,8 @@ description: Make a finished 3D animated kids' learning cartoon (MP4 + subtitles
 
 # Kids cartoon video (English / Bilingual / Khmer)
 
+> **Skill folder:** the commands below use `~/.claude/skills/kids-cartoon-video` (the `install.sh` location). If the skill was installed from the plugin marketplace, use the "Base directory for this skill" that Claude Code shows when it loads instead.
+
 This skill turns an episode idea into a rendered 1080p cartoon. The same code draws Milo, Luna and Bobo in every scene, so they always look identical. You write one Python file, `script_data.py`, which holds the episode's lines, pauses and events. The pipeline then:
 
 1. voices every line: macOS `say` for English, edge-tts neural voices for Khmer

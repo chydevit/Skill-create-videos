@@ -1,6 +1,6 @@
 ---
 name: saas-promo
-description: Make a kinetic SaaS / startup / product / developer promo video (1080p60 MP4) in one fixed, fast motion-design style: an ~11-second teaser, or a ~50-second version with chapters (one per product or project) cut on the beat of the user's own song. It opens with glyph flashes and purple/lime neon shapes, then types a word with a cursor while a 3D swirl of your screenshots orbits it. Cards slide onto a painted meadow and build a bento wall with words typing inside them, and the camera zooms into a card. A glowing gradient orb then reveals the headline word by word, and a glitch drops into a long-exposure flower on a blue-to-orange sky with flying symbols and "From … / To …". Every frame is drawn in code, with typing, whoosh, riser and impact sound effects and a synthesised ambient bed or your own song (its tempo and drop are measured, so every cut lands on the beat), mixed to -14 LUFS. English or Khmer. Use it whenever the user wants a SaaS promo, product or app teaser, a developer or portfolio promo, a longer 30-60 s promo set to a song, startup launch video, website / UI showcase, agency teaser, a short promo "like this template" or like "skill 1", a Khmer version of one, or types /saas-promo, even if they only hand over a few screenshots and a headline.
+description: Make a kinetic SaaS, startup, product or developer promo video (1080p60 MP4) in one fast motion-design style, as an ~11-second teaser or a ~50-second cut with one chapter per product or project, cut on the beat of the user's own song. Glyph flashes, a typed word inside a 3D swirl of screenshots, a bento wall, a gradient orb revealing the headline, and a glitch into a long-exposure flower with "From … / To …". Chapters can instead show an app in a browser, phones, a terminal, a carousel or a video player, or a quote, services, skills, a commit heatmap or a timeline, with six themes, effects and an end card. Drawn in code, in English or Khmer. Use it whenever the user wants a SaaS promo, product or app teaser, a developer or portfolio promo, a 30-60 s promo set to a song, a startup launch video, a website or UI showcase, an agency teaser, a promo "like this template" or like "skill 1", a Khmer version of one, or types /saas-promo, even if they only hand over a few screenshots and a headline.
 ---
 
 # SaaS promo (template: "skill 1")
@@ -33,6 +33,90 @@ Add `"chapters"` (one per product, project or theme) and the same four scenes re
 
 Four chapters with three typed openers give 23 bars, which is ~50 s at 109 BPM.
 - **Pictures:** tag each with `"tag"` to file it under its chapter.
+
+### Showcase styles: one app per chapter
+A chapter can swap its wall for a **showcase style** with `"style"`, which suits a portfolio: each skill is shown through a real app. The chapter's own texts go inside the beat, so it has no orb after it.
+
+| `style` | Bars | What plays | The chapter gives |
+|---|---|---|---|
+| `browser` | 2 | A browser window rises in and types the app's URL. The page (the first tagged picture) loads and scrolls if it's tall, and a second tagged picture floats over the corner, for example the mobile view. The text column sits on the right | `url`, `kind`, `title`, `desc`, `stack` |
+| `phone` | 2 | Up to three floating phones show the tagged pictures (portrait mobile screenshots; tall ones scroll). The text column sits on the left | `kind`, `title`, `desc`, `stack` |
+| `terminal` | 2 | A code window types `points` one line at a time (each line gets a green ✓ when done), beside the tilted first tagged picture | `kind`, `title`, `points`, `term` (window title), `stack` |
+| `carousel` | 3 | A 3D carousel brings the tagged pictures forward one at a time, each fully visible with its caption and a position indicator. The neighbours sit dimmed at the sides. Best for app mockups or square pictures, which a wall would crop. The text column sits on the left | `kind`, `title`, `desc`, `captions` (one per picture), `stack` |
+| `player` | 3 | A video player plays real footage from the user's own films: a play button pops, then each clip plays in turn with "Now playing" and its title, a progress bar and a dip at every cut. A strip of the tagged pictures (covers) sits under the player, with the playing episode lit up. The text column sits on the left | `kind`, `title`, `desc`, `stack`, `clips: [{file, at, len, title, thumb}]` |
+| `quote` | 2 | Kinetic type: each word rises out of its line, as big as fits in 3 lines. The `highlight` words glow in a gradient and get underlined, a big quote mark pops in and the `by` line fades in. No pictures needed | `quote`, `highlight`, `by` |
+| `services` | 2.5 | "What I build": up to 4 glass cards flip in, each with a line icon (`web`, `mobile`, `api`, `ai`), a title and a stack line, while a spotlight sweeps across them | `kind`, `title`, `items: [{icon, title, sub}]` |
+| `skills` | 3 | Technologies in columns by area, each tile with the person's own level (`Expert` filled, anything else outlined), plus "N technologies across M areas" counting up | `kind`, `title`, `groups: [{name, items: [[tech, level]]}]` |
+| `heatmap` | 2.5 | A year of commits as a contribution calendar: it sweeps in column by column, the busiest day gets a tooltip, and the `stats` count up | `kind`, `title`, `heat: {start, days}`, `stats` |
+| `timeline` | 3 | Someone's history: an optional cut-out `portrait` slides in, a glowing line draws across `events` (year node, a picture by `tag`, title, sub), then `stats` count up | `eyebrow`, `title`, `events`, `stats` |
+
+- `kind` is the small eyebrow line, for example "AI developer tool · 2026". `stack` becomes tech pills that pop in.
+- Use `colors: {"accent": …}` per chapter for the pills, cursor and eyebrow, and `orb` for the background glows.
+- **Intro order:** `"intro"` sets the intro beats: the default is `["open", "wall", "orb"]`. `["open", "timeline", "orb"]` puts the top-level `"timeline"` right after the name.
+- **Portrait:** the top-level `"portrait"` is a cut-out PNG with transparency for the timeline.
+- **Facts only.** For a person, take every year, title, number and stack from their own site or CV, never from guesses.
+- **Pictures:**
+  - Capture live apps at desktop size (1440×900) and phone size (390×844 at 2×) with headless Chrome after scrolling. The project's pictures folder must hold copies, because outside folders get moved or deleted.
+  - Free-tier hosts (Render) can show "Service Suspended". Use the screenshots on the person's own project pages instead.
+
+`examples/chy-devit-journey.json` is a full ~48 s example: intro timeline, then GenNal (terminal), Spin (phone), GenDocs (browser), Flutter apps (carousel), games (browser) and cartoons (player, playing real footage).
+
+### Themes and effects
+- **`"theme"`** re-skins every scene at once: stage backgrounds, text, glass cards, shadows, the orb, browser chrome, tooltips and the end card.
+  - `dark` (default).
+  - `light`: an editorial off-white page, dark ink, white cards, indigo accents and a pastel sky.
+  - `neon`: a synthwave horizon with a striped sun, a moving magenta grid floor and scanlines, plus hot-pink and cyan accents.
+  - `terminal`: a green CRT with monospace type (Menlo), a phosphor grid, a rolling scan band and dark tube corners.
+  - `aurora`: a night sky with stars and flowing green, teal and violet aurora ribbons, plus glass cards.
+  - `paper`: a print look with warm paper, serif type (Georgia), red and blue ink blobs, halftone dots, paper fibres, ink outlines and hard offset shadows.
+  - Each theme brings its own colours (and font for English); `colors` in promo.json still overrides them.
+  - Remove per-chapter `colors` / `orb` in a themed copy so the theme's palette rules. Set wall chapters to `"wall": "dark"` so they use the theme's stage instead of the meadow.
+- **`"effects"`** is a post layer over every frame. Give a list, or `"all"`:
+  - `zoom`: a slow push-in on every scene.
+  - `shake`: a punch-in and shake on each cut.
+  - `chroma`: a red/cyan split on each cut.
+  - `flash`: a white flash on each cut.
+  - `leaks`: warm light leaks drifting across at cuts.
+  - `sweep`: a light beam after each cut.
+  - `particles`: floating dust in the theme colours.
+  - `vignette`: darker edges.
+  - `grain`: animated film grain.
+  - `glitch`: sliced, shifted strips and colour blocks on cuts.
+  - `pixel`: the picture breaks into blocks across each cut.
+  - `zoomblur`: a radial zoom blur out of each cut.
+  - `rays`: slow god rays from the top-left.
+  - `bokeh`: big soft out-of-focus lights.
+  - `scan`: CRT scanlines with a faint flicker.
+  - Good sets per theme:
+    - `light` / `paper`: `["zoom", "sweep", "leaks", "particles", "vignette", "grain"]`
+    - `aurora`: `["zoom", "zoomblur", "sweep", "rays", "bokeh", "particles", "vignette", "grain"]`
+    - `terminal`: `["glitch", "pixel", "chroma", "shake", "flash", "scan", "vignette", "grain"]`
+    - `neon`: the first nine effects, or `"all"` for all 15.
+- **Several looks from one project:** keep one config per look in the same folder (for example `promo-light.json` and `promo-neon.json`, each with its own `name`) and pass that file to `promo.sh`. Render them one after another, because they share `build/`.
+
+**Profile styles: facts only.** `skills`, `services` and `quote` take their words from the person's own site, never from guesses. `heatmap` needs real commit data; build it from local git history only, never by calling an outside service with their name:
+
+```bash
+git -C <repo> log --all --since=<start> --format='%an|%ad' --date=short
+```
+
+Run that per repo. Keep only the person's author names, skip cloned third-party repos, and count commits per day for 53 weeks. Put the counts in `heat.days` (371 numbers starting at `heat.start`). Say in the video what was counted: commits, projects, active days.
+
+**End card (`ending`).** With `"ending"`, the finale keeps the flower and the "From … / To …" lines, with a soft dark band behind them so white words read on the petals. Then the flower blurs back and an end card rises:
+- the cut-out `portrait` on the left;
+- an `eyebrow` that types in, the `name` in big gradient letters, and the `role`;
+- a pulsing green `badge` such as "Available for projects";
+- up to 6 `links` as pills with simple icons (`web`, `github`, `tiktok`, `linkedin`, `mail`).
+
+The finale grows to 3 bars, so the card holds for about 3 s. Take every line from the person's own site, and use only links they gave you.
+
+**Walls stay focused.** A chapter's wall shows only its own tagged pictures, on a layout sized to how many it has:
+- 11 or more: the full 12 cards;
+- 6-10: 8 bigger cards;
+- up to 5: 6 cards with a tall hero card.
+
+With fewer than 4 pictures, built-in UI cards fill the gaps, so tag at least 4. The intro wall (no tag) still uses every picture. For films, prefer `player`; for app mockups, `carousel`.
+- **Player clips:** cut each clip (3-4 s, one shot) into the project folder first, for example `ffmpeg -ss 101.5 -t 3.6 -i film.mp4 -an clips/x.mp4`. `assets.py` turns each one into frames at its own frame rate (up to 30 fps). Clips play muted under the song.
 - **Wall looks:** `"meadow"` (day), `"dusk"` (sunset) or `"dark"` (the dot-wave field with glows in the chapter's orb colours). Alternating them keeps the chapters apart.
 - **Music sync:**
   - With `music`, `assets.py` measures the song's tempo and its drop (the biggest lift in energy, snapped to a kick drum). The video starts so that the first cut, after the intro swirl, lands on the drop, and every later cut sits on the bar grid.

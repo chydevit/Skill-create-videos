@@ -1,24 +1,6 @@
 ---
 name: comedy-cartoon-2d
-description: >-
-  2D cartoon builder for comedy shorts and character stories: turns a cartoon brief, build prompt, story script,
-  beat sheet or gag idea into a finished 1–4 minute MP4 (plus a cover thumbnail) in a bold modern TV-cartoon
-  style or a softer pastel style. It uses thick black outlines, flat bright colours with one-tone shading, squash-and-stretch, smears, holds before gags and characters animated on twos, all drawn in code
-  (Node + canvas, 1920×1080, 24 fps). It ships with a synthesized frantic jazz chase score (walking bass, swing
-  drums, brass stabs, stings, tape-stops) and 80+ cartoon sound effects (boings, honks, skids, slide whistles,
-  sirens, bike bells, quacks, sad trombone). Dialogue can be in Khmer (default when the user writes Khmer or asks
-  for it) or English, spoken by locked VoxCPM2 voices, with Khmer lettering in Koulen and soft Khmer/English
-  subtitles. Story films get a natural-proportion person rig, lip-sync from the voice clips, a narrator voice,
-  a timeline that follows the real dialogue, and gentle music (warm, upbeat, build, triumph, tender, love, game).
-  It carries the Office series cast (Smey, Nimith, David, Sopheak, Leanghak, Pisey, Kimlong, Channy, Sreyneang)
-  with their locked voices and sets. Use it
-  whenever the user wants a funny animated short, slapstick, chase or heist cartoon, a gag cartoon "like a TV
-  cartoon short", a story video with characters who talk (workplace, team, lesson, introduction or heartfelt
-  story) with scenes and dialogue lines, a 2D animation build prompt with characters, beats and timings, a video
-  "like Getaway Car", a new episode with Benny, Marge, the bike cop, Bong Smei, Bong Nimith, Devit/David, Sopheak,
-  Leanghak, Pisey or Kimlong (វគ្គថ្មី), or a cartoon
-  re-voiced in Khmer, even if they don't name the skill. Prefer khmer-2d-animation for chibi Khmer folk tales,
-  kids-cartoon-video for 3D kids learning videos and flat-explainer-doc for narrated explainers.
+description: 2D cartoon builder for comedy shorts and character stories. Turns a brief, build prompt, script, beat sheet or gag idea into a finished 1–4 minute MP4 and cover in a bold TV-cartoon or pastel style drawn in code, with a jazz chase score, 80+ cartoon sound effects, and Khmer (default when the user writes Khmer) or English dialogue in locked VoxCPM2 voices with lip-sync and subtitles. It carries the Office series cast (Smey, Nimith, David, Sopheak, Pisey, Kimlong and more). Use it whenever the user wants a funny animated short, slapstick, chase or heist cartoon, a story video with talking characters (workplace, team, lesson or heartfelt), a 2D animation build prompt with beats and timings, a video "like Getaway Car", a new episode (វគ្គថ្មី) with Benny, Marge, Bong Smei, Bong Nimith, Devit or the Office cast, or a cartoon re-voiced in Khmer, even if they don't name the skill. Prefer khmer-2d-animation for chibi Khmer folk tales, kids-cartoon-video for 3D kids videos and flat-explainer-doc for explainers.
 ---
 
 # Comedy & Story Cartoon 2D
@@ -36,7 +18,7 @@ effects, dialogue, lip-sync, subtitles. Three worked examples show the kinds of 
   a camera viewfinder (REC ●), slow motion with falling sunflowers, a freeze-frame group photo, chorus lines and the
   `love` music sting. Start a new episode of the series from it (story.md §8).
 
-`SK` = this skill's folder (`~/.claude/skills/comedy-cartoon-2d`).
+`SK` = this skill's folder (`~/.claude/skills/comedy-cartoon-2d`, or in a plugin install the "Base directory for this skill" shown when it loads).
 
 ## Requirements
 macOS (Apple Silicon is best), Node 18+, ffmpeg. Dialogue uses VoxCPM2 from `$VOX_PY`, the khmer-2d-animation

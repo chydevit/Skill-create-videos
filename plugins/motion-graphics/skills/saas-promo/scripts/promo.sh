@@ -36,12 +36,12 @@ for st in "${STAGES[@]}"; do
   echo "== $st"
   case $st in
     assets) "$PY" "$HERE/assets.py" "$CFG" ;;
-    plan)   node "$HERE/render.mjs" --project "$P" --cues "$P/build/cues.json" ;;
+    plan)   node "$HERE/render.mjs" --project "$P" --config "$CFG" --cues "$P/build/cues.json" ;;
     mix)    "$PY" "$HERE/audio.py" "$CFG" ;;
     render)
       if [ $PREVIEW = 1 ]; then
         rm -rf "${P:?}/build/stills"
-        node "$HERE/render.mjs" --project "$P" --out "$P/build/stills" --times auto
+        node "$HERE/render.mjs" --project "$P" --config "$CFG" --out "$P/build/stills" --times auto
         ROWS=$(( ($(ls "$P/build/stills" | wc -l) + 3) / 4 ))
         ffmpeg -nostdin -v error -y -pattern_type glob -i "$P/build/stills/t_*.png" -vf "scale=640:-1,tile=4x$ROWS:padding=4:color=black" -frames:v 1 "$P/out/$NAME-preview.png"
         echo "preview -> $P/out/$NAME-preview.png"
@@ -51,7 +51,7 @@ for st in "${STAGES[@]}"; do
         STEP=$(( (TOTAL + JOBS - 1) / JOBS )); pids=()
         for j in $(seq 0 $((JOBS - 1))); do
           a=$((j * STEP)); b=$(( a + STEP < TOTAL ? a + STEP : TOTAL ))
-          node "$HERE/render.mjs" --project "$P" --out "$P/build/frames" --from $a --to $b > "$P/build/render-$j.log" 2>&1 & pids+=($!)
+          node "$HERE/render.mjs" --project "$P" --config "$CFG" --out "$P/build/frames" --from $a --to $b > "$P/build/render-$j.log" 2>&1 & pids+=($!)
         done
         for p in "${pids[@]}"; do wait "$p" || die "a renderer failed: see $P/build/render-*.log"; done
         n=$(ls "$P/build/frames" | wc -l | tr -d ' '); [ "$n" = "$TOTAL" ] || die "rendered $n of $TOTAL frames"

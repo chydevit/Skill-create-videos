@@ -15,6 +15,7 @@ const PROJ = path.resolve(opt('--project', '.'));
 const outDir = path.resolve(opt('--out', path.join(PROJ, 'build/frames')));
 const fps = Number(opt('--fps', 60));
 const timesArg = opt('--times', null);
+const cfgName = path.basename(opt('--config', 'promo.json'));   // which config file in the project the scene reads
 const cuesOut = opt('--cues', null);   // write {dur, cues, sections} from the scene's timeline and exit (no frames)
 if (!cuesOut) fs.mkdirSync(outDir, { recursive: true });
 
@@ -71,7 +72,7 @@ try {
     if (r.result?.exceptionDetails) throw new Error(JSON.stringify(r.result.exceptionDetails).slice(0, 800));
     return r.result?.result?.value;
   };
-  await send('Page.navigate', { url: `http://127.0.0.1:${port}/skill/scripts/index.html` });
+  await send('Page.navigate', { url: `http://127.0.0.1:${port}/skill/scripts/index.html?cfg=${encodeURIComponent(cfgName)}` });
   let ready = false;
   for (let i = 0; i < 400 && !ready; i++) {
     ready = await ev('window.ready === true').catch(() => false);
