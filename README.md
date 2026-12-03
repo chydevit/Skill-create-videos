@@ -166,6 +166,8 @@ You don't have to type the slash: asking in plain words ("make an intro reel abo
 ### `/saas-promo`
 - **The scenes:** glyph flashes, your word typing inside a 3D swirl of your cards, a bento wall on a painted meadow, a glowing orb headline, and a "From … / To …" finale.
 - **Long cut:** add `chapters` for ~50 s. Give it a song and the skill measures its tempo and drop, so the first cut lands on the drop and every cut on a bar.
+- **Showcase styles:** a chapter can show an app in a `browser`, on `phone`s, in a `terminal`, a 3D `carousel` or a video `player`, or be a `quote`, `services`, `skills`, a commit `heatmap` or a `timeline`.
+- **Themes, effects and end card:** six themes (`dark`, `light`, `neon`, `terminal`, `aurora`, `paper`), 15 optional effects (zoom, glitch, light leaks, grain…) and an `ending` card with your portrait, badge and links.
 - **Docs:** [SKILL.md](plugins/motion-graphics/skills/saas-promo/SKILL.md), [all config keys](plugins/motion-graphics/skills/saas-promo/references/config.md).
 
 ### `/brand-promo`

@@ -13,7 +13,7 @@ are vector rigs defined only by the character bible, so face, hair, outfit, prop
 are identical in every shot by construction. Never describe or render them any other way: no
 photorealism, no 3D, no anime.
 
-Skill folder: `~/.claude/skills/khmer-2d-animation` (called `SK` below). All commands:
+Skill folder: `~/.claude/skills/khmer-2d-animation`, or in a plugin install the "Base directory for this skill" shown when it loads (called `SK` below). All commands:
 `SK/.venv/bin/python SK/scripts/kh2d.py <command> <project>`.
 
 ## Critical rule: never jump straight to the final movie

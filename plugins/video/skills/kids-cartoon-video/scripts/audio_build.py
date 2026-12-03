@@ -59,7 +59,15 @@ GROUPS = {"all": ["milo", "luna", "bobo"], "ml": ["milo", "luna"]}
 
 # Khmer engine: VoxCPM2 (default when its venv exists) or edge-tts (KM_ENGINE=edge).
 # VoxCPM2 runs locally through the khmer-2d-animation skill's .venv-vox and worker.
-KH2D = os.path.expanduser("~/.claude/skills/khmer-2d-animation")
+def _skill_dir(name):
+    """Another skill's folder: ~/.claude/skills/<name> (linked or copied install), else the folder next to
+    this skill (plugin install, where the skills of one plugin sit side by side)."""
+    home = os.path.expanduser("~/.claude/skills/" + name)
+    near = os.path.join(os.path.dirname(os.path.dirname(os.path.dirname(os.path.realpath(__file__)))), name)
+    return home if os.path.isdir(home) or not os.path.isdir(near) else near
+
+
+KH2D = _skill_dir("khmer-2d-animation")
 VOX_PY = os.path.join(KH2D, ".venv-vox", "bin", "python")
 VOX_WORKER = os.path.join(KH2D, "scripts", "tts_vox.py")
 KM_ENGINE = os.environ.get("KM_ENGINE") or ("voxcpm" if os.path.exists(VOX_PY) else "edge")

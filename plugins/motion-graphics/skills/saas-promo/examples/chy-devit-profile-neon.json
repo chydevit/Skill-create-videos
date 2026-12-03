@@ -1,0 +1,717 @@
+{
+  "name": "chy-devit-profile-neon",
+  "lang": "en",
+  "music": "song.mp3",
+  "sfxLevel": -4,
+  "portrait": "pictures/00-portrait.png",
+  "intro": [
+    "open",
+    "orb"
+  ],
+  "cards": [
+    {
+      "file": "pictures/13-tl-vibe-gennal.png",
+      "tag": "featured"
+    },
+    {
+      "file": "pictures/61-games-porpor.jpg",
+      "tag": "featured"
+    },
+    {
+      "file": "pictures/14-tl-now-spin.jpg",
+      "tag": "featured"
+    },
+    {
+      "file": "pictures/42-gendocs-cover.jpg",
+      "tag": "featured"
+    },
+    {
+      "file": "pictures/719-cartoon-team-story-cover.jpg",
+      "tag": "featured"
+    },
+    {
+      "file": "pictures/01-portfolio-hero.png"
+    },
+    {
+      "file": "pictures/02-portfolio-about.png"
+    },
+    {
+      "file": "pictures/03-portfolio-projects.png"
+    },
+    {
+      "file": "pictures/10-tl-education.png"
+    },
+    {
+      "file": "pictures/11-tl-freelance-emenu.png"
+    },
+    {
+      "file": "pictures/12-freelance-pos.png"
+    },
+    {
+      "file": "pictures/20-gennal-editor.png"
+    },
+    {
+      "file": "pictures/21-gennal-float.png"
+    },
+    {
+      "file": "pictures/22-gennal-icon.png"
+    },
+    {
+      "file": "pictures/30-spin-mobile.png"
+    },
+    {
+      "file": "pictures/31-spin-mobile-results.png"
+    },
+    {
+      "file": "pictures/40-gendocs-desktop.png"
+    },
+    {
+      "file": "pictures/41-gendocs-mobile.png"
+    },
+    {
+      "file": "pictures/50-mobile-crud.png"
+    },
+    {
+      "file": "pictures/51-mobile-ticket.png"
+    },
+    {
+      "file": "pictures/52-mobile-foodpanda.png"
+    },
+    {
+      "file": "pictures/60-games-galaxy.png"
+    },
+    {
+      "file": "pictures/62-games-porpor-poster.jpg"
+    },
+    {
+      "file": "pictures/63-games-galaxy-mobile.png"
+    },
+    {
+      "file": "pictures/720-cartoon-kimlong-cover.jpg"
+    },
+    {
+      "file": "pictures/721-cartoon-getaway-cover.jpg"
+    },
+    {
+      "file": "pictures/722-cartoon-kimlong-characters.jpg"
+    },
+    {
+      "file": "pictures/723-cartoon-getaway-chase.jpg"
+    },
+    {
+      "file": "pictures/724-cartoon-team-night.jpg"
+    },
+    {
+      "file": "pictures/80-portfolio-skills.png"
+    }
+  ],
+  "text": {
+    "typed": "Chy Devit.",
+    "glyphs": "</>{}#@",
+    "headline": "Full-Stack Developer from Phnom Penh",
+    "sub": "Web apps, mobile apps, REST APIs and AI-powered developer tools, in English and Khmer",
+    "from": "From an idea",
+    "to": "To something people can use",
+    "labels": [
+      "Ask the agent…",
+      "GenNal",
+      "GenDocs",
+      "Flutter",
+      "Next.js",
+      "Spin"
+    ]
+  },
+  "chapters": [
+    {
+      "style": "quote",
+      "tag": "quote",
+      "quote": "Turning ideas into beautiful digital experiences.",
+      "highlight": [
+        "ideas",
+        "beautiful"
+      ],
+      "by": "Chy Devit"
+    },
+    {
+      "style": "services",
+      "tag": "services",
+      "kind": "What I build",
+      "title": "Four kinds of software",
+      "items": [
+        {
+          "icon": "web",
+          "title": "Web apps",
+          "sub": "React, Next.js, Tailwind CSS"
+        },
+        {
+          "icon": "mobile",
+          "title": "Mobile apps",
+          "sub": "Flutter, Dart"
+        },
+        {
+          "icon": "api",
+          "title": "APIs & backend",
+          "sub": "Laravel, Node.js, PostgreSQL"
+        },
+        {
+          "icon": "ai",
+          "title": "AI developer tools",
+          "sub": "Electron, LLM agents"
+        }
+      ]
+    },
+    {
+      "style": "skills",
+      "tag": "skills",
+      "kind": "My skills",
+      "title": "The tools I work with",
+      "groups": [
+        {
+          "name": "Frontend",
+          "items": [
+            [
+              "HTML",
+              "Expert"
+            ],
+            [
+              "CSS",
+              "Expert"
+            ],
+            [
+              "JavaScript",
+              "Expert"
+            ],
+            [
+              "React.js",
+              "Advanced"
+            ],
+            [
+              "Next.js",
+              "Advanced"
+            ],
+            [
+              "Tailwind CSS",
+              "Expert"
+            ],
+            [
+              "TypeScript",
+              "Advanced"
+            ]
+          ]
+        },
+        {
+          "name": "Backend",
+          "items": [
+            [
+              "PHP",
+              "Advanced"
+            ],
+            [
+              "Node.js",
+              "Advanced"
+            ],
+            [
+              "Express.js",
+              "Advanced"
+            ],
+            [
+              "Laravel",
+              "Advanced"
+            ]
+          ]
+        },
+        {
+          "name": "Tools",
+          "items": [
+            [
+              "Git",
+              "Expert"
+            ],
+            [
+              "GitHub",
+              "Expert"
+            ],
+            [
+              "VS Code",
+              "Expert"
+            ],
+            [
+              "Figma",
+              "Advanced"
+            ]
+          ]
+        },
+        {
+          "name": "Mobile",
+          "items": [
+            [
+              "Flutter",
+              "Advanced"
+            ],
+            [
+              "Dart",
+              "Advanced"
+            ]
+          ]
+        },
+        {
+          "name": "Database",
+          "items": [
+            [
+              "MySQL",
+              "Advanced"
+            ],
+            [
+              "PostgreSQL",
+              "Advanced"
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "style": "heatmap",
+      "tag": "code",
+      "kind": "Code, tracked over time",
+      "title": "A year of commits",
+      "heat": {
+        "start": "2025-11-11",
+        "days": [
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          2,
+          0,
+          0,
+          0,
+          4,
+          1,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          8,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          2,
+          1,
+          0,
+          0,
+          0,
+          0,
+          1,
+          0,
+          0,
+          0,
+          4,
+          12,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          4,
+          0,
+          0,
+          1,
+          0,
+          0,
+          1,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          1,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          2,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          2,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          1,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          1,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          1,
+          0,
+          0,
+          0,
+          0,
+          1,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          1,
+          0,
+          0,
+          0,
+          0,
+          1,
+          1,
+          11,
+          2,
+          0,
+          3,
+          1,
+          0,
+          0,
+          0,
+          2,
+          6,
+          4,
+          0,
+          0,
+          2,
+          3,
+          1,
+          2,
+          11,
+          4,
+          3,
+          7,
+          0,
+          0,
+          2,
+          13,
+          6,
+          25,
+          12,
+          0,
+          4,
+          0,
+          18,
+          2,
+          5,
+          1,
+          0,
+          6,
+          10,
+          16,
+          10,
+          9,
+          0,
+          0,
+          7,
+          17,
+          1,
+          16,
+          3,
+          0,
+          0,
+          2,
+          0,
+          0,
+          0,
+          7,
+          1,
+          0,
+          1,
+          3,
+          4,
+          0,
+          0,
+          0,
+          0,
+          11,
+          0,
+          2,
+          5,
+          0,
+          0,
+          0,
+          8,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          4,
+          0,
+          2,
+          5,
+          4,
+          0,
+          0,
+          4,
+          5,
+          12,
+          3,
+          1,
+          9,
+          0,
+          3,
+          23,
+          3,
+          3,
+          6,
+          0,
+          0,
+          5,
+          6,
+          8,
+          10,
+          0,
+          1,
+          0,
+          0,
+          1,
+          7,
+          1,
+          10,
+          0,
+          0,
+          0
+        ]
+      },
+      "stats": [
+        {
+          "value": "478",
+          "label": "commits"
+        },
+        {
+          "value": "13",
+          "label": "projects"
+        },
+        {
+          "value": "91",
+          "label": "active days"
+        }
+      ]
+    },
+    {
+      "style": "carousel",
+      "tag": "featured",
+      "kind": "Featured projects",
+      "title": "Shipped and live",
+      "desc": "A few of the 19 projects he has built since 2023.",
+      "captions": [
+        "GenNal · AI desktop cockpit",
+        "PorPor Journey · Khmer alphabet game",
+        "Spin · prize games for businesses",
+        "GenDocs · bilingual developer docs",
+        "Comedy Cartoon 2D · shorts drawn in code"
+      ],
+      "stack": [
+        "Electron",
+        "Next.js",
+        "Node.js",
+        "React",
+        "Canvas"
+      ]
+    }
+  ],
+  "ending": {
+    "eyebrow": "Let's work together",
+    "name": "Chy Devit",
+    "role": "Full-Stack Web, Mobile & AI Developer",
+    "badge": "Available for projects",
+    "links": [
+      {
+        "icon": "web",
+        "text": "chydevit.vercel.app"
+      },
+      {
+        "icon": "github",
+        "text": "github.com/chydevit"
+      },
+      {
+        "icon": "tiktok",
+        "text": "tiktok.com/@nhvit7777"
+      },
+      {
+        "icon": "linkedin",
+        "text": "linkedin.com/in/chy-devit-4971032b2"
+      }
+    ]
+  },
+  "sfxDir": "~/Edit VD/1000+ Sound Design Asset/336 SFX/MIX",
+  "theme": "neon",
+  "effects": "all"
+}

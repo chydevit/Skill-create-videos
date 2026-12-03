@@ -24,7 +24,15 @@ import zipfile
 import numpy as np
 import shapefile
 
-KH = os.path.expanduser("~/.claude/skills/khmer-history-doc")
+def _skill_dir(name):
+    """Another skill's folder: ~/.claude/skills/<name> (linked or copied install), else the folder next to
+    this skill (plugin install, where the skills of one plugin sit side by side)."""
+    home = os.path.expanduser("~/.claude/skills/" + name)
+    near = os.path.join(os.path.dirname(os.path.dirname(os.path.dirname(os.path.realpath(__file__)))), name)
+    return home if os.path.isdir(home) or not os.path.isdir(near) else near
+
+
+KH = _skill_dir("khmer-history-doc")
 CACHE = os.path.join(KH, "geo_cache")
 STYLES = {
     "ochre": dict(sea="#4aa58c", sea_grid="#5bb39a", wave="#8fd8b8", shadow="#2d6e66", coast="#f2961d",

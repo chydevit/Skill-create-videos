@@ -16,7 +16,15 @@ import subprocess
 import sys
 
 SK = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
-BASE = os.path.expanduser("~/.claude/skills/khmer-history-doc")   # shared render + VoxCPM2 environments, geo fetcher
+def _skill_dir(name):
+    """Another skill's folder: ~/.claude/skills/<name> (linked or copied install), else the folder next to
+    this skill (plugin install, where the skills of one plugin sit side by side)."""
+    home = os.path.expanduser("~/.claude/skills/" + name)
+    near = os.path.join(os.path.dirname(os.path.dirname(os.path.dirname(os.path.realpath(__file__)))), name)
+    return home if os.path.isdir(home) or not os.path.isdir(near) else near
+
+
+BASE = _skill_dir("khmer-history-doc")   # shared render + VoxCPM2 environments, geo fetcher
 
 
 def main():

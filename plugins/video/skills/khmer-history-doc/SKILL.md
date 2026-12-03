@@ -5,6 +5,8 @@ description: Khmer History Documentary Builder. Turns a Cambodian history, archa
 
 # Khmer History Documentary Builder
 
+> **Skill folder:** the commands below use `~/.claude/skills/khmer-history-doc` (the `install.sh` location). If the skill was installed from the plugin marketplace, use the "Base directory for this skill" that Claude Code shows when it loads instead.
+
 This skill produces 10–20-minute educational documentaries in Khmer, with English subtitles, in a hand-made paper-cut style. The engine was refined over five films (Kampong Cham, Khmer Rouge, Preah Vihear, Ta Moan and Funan). The Funan film (15:41) is the full worked example in `examples/funan/`.
 
 **The rule above all others: accuracy beats drama.** Never invent history. Every narrated claim must come from `docs/fact_sheet.md`, with a tag such as DOCUMENTED, INSCRIPTION, ARCHAEOLOGY, LEGEND, DEBATED or HYPOTHESIS. Every picture that is not authentic evidence carries an on-screen badge (`recon`, `legend`, `map_recon`, `guide`, …). The guide character is always labelled fictional.

@@ -52,6 +52,15 @@ A card can be `{"file": "shot.png", "tag": "app"}`: the chapter with that `tag` 
 | `bpm` / `musicDrop` | auto | the song's tempo and drop (song seconds), when the measurement prints wrong values |
 | `sfxLevel` | `0` | dB added to every sound effect (for example `-4` under a song) |
 | `wall` | `meadow` | the look of the intro wall: `meadow`, `dusk` or `dark` |
-| `chapters` | none | turns on the ~50 s long cut. Each chapter is `{tag, typed, bento, headline, sub, wall, orb, colors, labels}`. Without `typed` it has no swirl opener. Its beats are 1.5 bars each (bars from the song's tempo, or 2.2 s without music) |
+| `chapters` | none | turns on the ~50 s long cut. Each chapter is `{tag, typed, bento, headline, sub, wall, orb, colors, labels}`. Without `typed` it has no swirl opener. A wall chapter gets an orb only when it has a `headline`. Its beats are 1.5 bars each (bars from the song's tempo, or 2.2 s without music) |
+| `chapters[].style` | `wall` | `browser`, `phone`, `terminal`, `carousel` (with `captions`, one per picture), `player` (with `clips`), `timeline`, or the profile styles `quote` (`quote`, `highlight`, `by`), `services` (`items`), `skills` (`groups`) and `heatmap` (`heat`, `stats`): a showcase beat in place of the wall, with no orb after it. It uses the chapter's `kind` (eyebrow), `title`, `desc`, `stack` (tech pills), plus `url` (browser), `points` + `term` (terminal) or `events` + `stats` (timeline). Its pictures are the cards with the chapter's `tag`, in list order |
+| `chapters[].bars` | by style | the beat's length in bars (browser / phone / terminal / quote 2, services / heatmap 2.5, carousel / player / timeline / skills 3) |
+| `chapters[].clips` | none | for `player`: `[{file, at, len, title, thumb}]`. Each clip is `len` seconds (default 3.6) of `file` from `at`, shown under "Now playing: `title`"; `thumb` is the index of its cover in the chapter's pictures |
+| `intro` | `["open", "wall", "orb"]` | the intro beats, in order. Allowed: `open`, `wall`, `orb`, `timeline` |
+| `timeline` | none | the intro timeline: `{eyebrow, title, events: [{year, title, sub, tag}], stats: [{value, label}], bars}`. A number `value` under 1000 counts up |
+| `ending` | none | an end card after the flower: `{eyebrow, name, role, badge, links: [{icon, text}], bars}`. Icons: `web`, `github` (a code icon), `tiktok` (a note), `linkedin`, `mail`. The finale becomes 3 bars (or `bars`); with it, `text.url` isn't drawn under the last line (put the site in `links`) |
+| `theme` | `dark` | `dark`, `light`, `neon`, `terminal`, `aurora` or `paper`: re-skins every scene (terminal and paper also change the English font). The theme's colours are defaults under `colors` |
+| `effects` | none | a list from `zoom`, `shake`, `zoomblur`, `pixel`, `chroma`, `glitch`, `leaks`, `rays`, `sweep`, `bokeh`, `particles`, `vignette`, `scan`, `grain`, `flash`, or `"all"` |
+| `portrait` | none | a cut-out PNG with transparency, shown on the left of every timeline |
 | `musicLevel` | `0` | dB added to the bed or track (for example `-3` makes the effects stand out more) |
 | `sfxDir` | none | a folder of sound files. The names in `audio.py` `SFX` are tried first, and missing ones are synthesised |

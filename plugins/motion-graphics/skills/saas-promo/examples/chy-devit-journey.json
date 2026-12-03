@@ -1,0 +1,395 @@
+{
+  "name": "chy-devit-journey",
+  "lang": "en",
+  "music": "song.mp3",
+  "sfxLevel": -4,
+  "portrait": "pictures/00-portrait.png",
+  "intro": [
+    "open",
+    "timeline",
+    "orb"
+  ],
+  "timeline": {
+    "eyebrow": "The journey",
+    "title": "Building since 2023",
+    "events": [
+      {
+        "year": "2023",
+        "title": "Norton University",
+        "sub": "Bachelor of Information Technology, in progress",
+        "tag": "tl-edu"
+      },
+      {
+        "year": "2023",
+        "title": "Frontend Developer",
+        "sub": "Freelance: React and Next.js web apps for clients",
+        "tag": "tl-free"
+      },
+      {
+        "year": "2025",
+        "title": "Vibe Coder",
+        "sub": "AI-powered developer tools with Codex, Claude and Gemini",
+        "tag": "tl-vibe"
+      },
+      {
+        "year": "2026",
+        "title": "GenNal & Spin",
+        "sub": "An AI desktop cockpit and a prize-game platform",
+        "tag": "tl-now"
+      }
+    ],
+    "stats": [
+      {
+        "value": "19",
+        "label": "projects built"
+      },
+      {
+        "value": "2023",
+        "label": "building since"
+      },
+      {
+        "value": "EN · ខ្មែរ",
+        "label": "builds in"
+      }
+    ]
+  },
+  "cards": [
+    {
+      "file": "pictures/01-portfolio-hero.png"
+    },
+    {
+      "file": "pictures/02-portfolio-about.png"
+    },
+    {
+      "file": "pictures/03-portfolio-projects.png"
+    },
+    {
+      "file": "pictures/10-tl-education.png",
+      "tag": "tl-edu"
+    },
+    {
+      "file": "pictures/11-tl-freelance-emenu.png",
+      "tag": "tl-free"
+    },
+    {
+      "file": "pictures/12-freelance-pos.png"
+    },
+    {
+      "file": "pictures/13-tl-vibe-gennal.png",
+      "tag": "tl-vibe"
+    },
+    {
+      "file": "pictures/14-tl-now-spin.jpg",
+      "tag": "tl-now"
+    },
+    {
+      "file": "pictures/20-gennal-editor.png",
+      "tag": "gennal"
+    },
+    {
+      "file": "pictures/21-gennal-float.png",
+      "tag": "gennal"
+    },
+    {
+      "file": "pictures/22-gennal-icon.png",
+      "tag": "gennal"
+    },
+    {
+      "file": "pictures/30-spin-mobile.png",
+      "tag": "spin"
+    },
+    {
+      "file": "pictures/31-spin-mobile-results.png",
+      "tag": "spin"
+    },
+    {
+      "file": "pictures/40-gendocs-desktop.png",
+      "tag": "gendocs"
+    },
+    {
+      "file": "pictures/41-gendocs-mobile.png",
+      "tag": "gendocs"
+    },
+    {
+      "file": "pictures/42-gendocs-cover.jpg",
+      "tag": "gendocs"
+    },
+    {
+      "file": "pictures/50-mobile-crud.png",
+      "tag": "mobile"
+    },
+    {
+      "file": "pictures/51-mobile-ticket.png",
+      "tag": "mobile"
+    },
+    {
+      "file": "pictures/52-mobile-foodpanda.png",
+      "tag": "mobile"
+    },
+    {
+      "file": "pictures/60-games-galaxy.png",
+      "tag": "games"
+    },
+    {
+      "file": "pictures/61-games-porpor.jpg",
+      "tag": "games"
+    },
+    {
+      "file": "pictures/62-games-porpor-poster.jpg",
+      "tag": "games"
+    },
+    {
+      "file": "pictures/63-games-galaxy-mobile.png",
+      "tag": "games"
+    },
+    {
+      "file": "pictures/719-cartoon-team-story-cover.jpg",
+      "tag": "cartoon"
+    },
+    {
+      "file": "pictures/720-cartoon-kimlong-cover.jpg",
+      "tag": "cartoon"
+    },
+    {
+      "file": "pictures/721-cartoon-getaway-cover.jpg",
+      "tag": "cartoon"
+    },
+    {
+      "file": "pictures/722-cartoon-kimlong-characters.jpg",
+      "tag": "cartoon"
+    },
+    {
+      "file": "pictures/723-cartoon-getaway-chase.jpg",
+      "tag": "cartoon"
+    },
+    {
+      "file": "pictures/724-cartoon-team-night.jpg",
+      "tag": "cartoon"
+    },
+    {
+      "file": "pictures/80-portfolio-skills.png"
+    }
+  ],
+  "text": {
+    "typed": "Chy Devit.",
+    "glyphs": "</>{}#@",
+    "headline": "Full-Stack Web, Mobile & AI Developer",
+    "sub": "Phnom Penh, Cambodia · Web apps, mobile apps, APIs and AI developer tools",
+    "from": "From AI agents",
+    "to": "To developer tools",
+    "url": "chydevit.vercel.app",
+    "labels": [
+      "Ask the agent…",
+      "GenNal",
+      "GenDocs",
+      "Flutter",
+      "Next.js",
+      "Spin"
+    ]
+  },
+  "colors": {
+    "neon": [
+      "#ffb21e",
+      "#8b5cf6"
+    ],
+    "orb": [
+      "#ffc53d",
+      "#ff7a2f",
+      "#a855f7",
+      "#22d3c5"
+    ],
+    "accent": "#f5a524",
+    "symbols": [
+      "#ff8a00",
+      "#2f8bff"
+    ]
+  },
+  "chapters": [
+    {
+      "tag": "gennal",
+      "typed": "GenNal.",
+      "style": "terminal",
+      "kind": "AI developer tool · 2026",
+      "title": "GenNal",
+      "term": "GenNal — key features",
+      "points": [
+        "Codex, Claude, Gemini and shell, side by side",
+        "Live usage and quota tracking",
+        "13 built-in themes with IDE mode",
+        "Command palette, Kanban board, custom CLIs"
+      ],
+      "stack": [
+        "Electron",
+        "TypeScript",
+        "React",
+        "Tailwind CSS"
+      ],
+      "orb": [
+        "#22d3ee",
+        "#6366f1",
+        "#a855f7",
+        "#14b8a6"
+      ],
+      "colors": {
+        "accent": "#38bdf8"
+      }
+    },
+    {
+      "tag": "spin",
+      "style": "phone",
+      "kind": "Full-stack platform · 2026",
+      "title": "Spin",
+      "desc": "Branded prize games any business can run, with server-side weighted draws, claim codes and an admin console. PharmKulen pharmacy is the first company using it.",
+      "stack": [
+        "Node.js",
+        "JavaScript",
+        "PostgreSQL",
+        "Docker"
+      ],
+      "orb": [
+        "#2dd4bf",
+        "#10b981",
+        "#0ea5e9",
+        "#a3e635"
+      ],
+      "colors": {
+        "accent": "#2dd4bf"
+      }
+    },
+    {
+      "tag": "gendocs",
+      "style": "browser",
+      "kind": "Web · developer docs",
+      "title": "GenDocs",
+      "url": "gen-docs-azure.vercel.app",
+      "desc": "A bilingual English and Khmer documentation hub for Flutter animated icons and React design tools.",
+      "stack": [
+        "React",
+        "Vite",
+        "React Router",
+        "CSS"
+      ],
+      "orb": [
+        "#fb923c",
+        "#f43f5e",
+        "#ffc53d",
+        "#ff7a2f"
+      ],
+      "colors": {
+        "accent": "#fb923c"
+      }
+    },
+    {
+      "tag": "mobile",
+      "style": "carousel",
+      "kind": "Mobile · Flutter",
+      "title": "Mobile Apps",
+      "desc": "Cross-platform apps in Flutter and Dart, with Express.js and Laravel backends.",
+      "captions": [
+        "CRUD app · Express.js backend",
+        "Ticket registration · Laravel backend",
+        "Foodpanda clone"
+      ],
+      "stack": [
+        "Flutter",
+        "Dart",
+        "Express.js",
+        "Laravel"
+      ],
+      "orb": [
+        "#60a5fa",
+        "#a78bfa",
+        "#f472b6",
+        "#38bdf8"
+      ],
+      "colors": {
+        "accent": "#60a5fa"
+      }
+    },
+    {
+      "tag": "games",
+      "style": "browser",
+      "kind": "Games · education · 3D",
+      "title": "Games",
+      "url": "game-galaxy-attack.vercel.app",
+      "desc": "Galaxy Attack, a browser space shooter. PorPor Journey, a Khmer alphabet game for children. ANGKOR, a 3D exploration game at Angkor Wat.",
+      "stack": [
+        "JavaScript",
+        "Canvas",
+        "Next.js",
+        "NestJS",
+        "Three.js"
+      ],
+      "orb": [
+        "#a855f7",
+        "#6366f1",
+        "#ec4899",
+        "#22d3ee"
+      ],
+      "colors": {
+        "accent": "#c084fc"
+      }
+    },
+    {
+      "tag": "cartoon",
+      "style": "player",
+      "kind": "Animation · drawn in code",
+      "title": "Comedy Cartoon 2D",
+      "desc": "Comedy shorts drawn entirely in code: from a script to a finished 2D film, with Khmer or English voices.",
+      "stack": [
+        "Node.js",
+        "Canvas",
+        "VoxCPM2",
+        "Khmer · English"
+      ],
+      "clips": [
+        {
+          "file": "clips/team-story-coding.mp4",
+          "len": 3.6,
+          "title": "Bong Smei, Bong Nimith & Devit",
+          "thumb": 0
+        },
+        {
+          "file": "clips/getaway-car-chase.mp4",
+          "len": 3.6,
+          "title": "Getaway Car",
+          "thumb": 2
+        }
+      ],
+      "orb": [
+        "#facc15",
+        "#fb923c",
+        "#f472b6",
+        "#a78bfa"
+      ],
+      "colors": {
+        "accent": "#facc15"
+      }
+    }
+  ],
+  "sfxDir": "~/Edit VD/1000+ Sound Design Asset/336 SFX/MIX",
+  "ending": {
+    "eyebrow": "Let's work together",
+    "name": "Chy Devit",
+    "role": "Full-Stack Web, Mobile & AI Developer",
+    "badge": "Available for projects",
+    "links": [
+      {
+        "icon": "web",
+        "text": "chydevit.vercel.app"
+      },
+      {
+        "icon": "github",
+        "text": "github.com/chydevit"
+      },
+      {
+        "icon": "tiktok",
+        "text": "tiktok.com/@nhvit7777"
+      },
+      {
+        "icon": "linkedin",
+        "text": "linkedin.com/in/chy-devit-4971032b2"
+      }
+    ]
+  }
+}

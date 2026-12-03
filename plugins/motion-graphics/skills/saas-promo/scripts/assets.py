@@ -12,6 +12,7 @@ default just early enough that its first cut lands on the drop. -> manifest "mus
 "hero", "backdrop" and "logo" (all optional) are copied the same way. Pictures are scaled to at most 1400 px wide.
 """
 import glob, json, os, shutil, subprocess, sys
+from fractions import Fraction
 
 CFG_PATH = os.path.abspath(sys.argv[1])
 P = os.path.dirname(CFG_PATH)
@@ -78,16 +79,37 @@ for i, (p, at, wall, tag) in enumerate(entries[:40]):
     cards.append({'src': rel, 'w': w, 'h': h, 'from': os.path.basename(p), **({} if wall else {'wall': False}), **({'tag': tag} if tag else {})})
 
 man = {'cards': cards}
-for key in ('hero', 'backdrop', 'logo'):
+for key in ('hero', 'backdrop', 'logo', 'portrait'):   # portrait: a cut-out photo (PNG with transparency) for the timeline
     v = CFG.get(key)
     if not v:
         continue
     src = resolve(v)
     if not os.path.exists(src):
         raise SystemExit(f'{key} not found: {src}')
-    ext = '.png' if (key == 'logo' or src.lower().endswith('.png')) else '.jpg'
-    still(src, f'{A}/{key}{ext}', maxw=1200 if key == 'logo' else 2400)
+    ext = '.png' if (key in ('logo', 'portrait') or src.lower().endswith('.png')) else '.jpg'
+    still(src, f'{A}/{key}{ext}', maxw=1200 if key in ('logo', 'portrait') else 2400)
     man[key] = f'{key}{ext}'
+
+# video clips for "player" chapters: each clip becomes a short frame sequence (its own frame rate, 1120 px wide)
+shutil.rmtree(f'{A}/clips', ignore_errors=True)
+clips = {}
+for ch in CFG.get('chapters', []) or []:
+    for k, c in enumerate(ch.get('clips') or []):
+        src = resolve(c['file'])
+        if not os.path.exists(src):
+            raise SystemExit(f'clip not found: {src}')
+        rel = f'clips/{ch.get("tag") or "chapter"}-{k}'
+        os.makedirs(f'{A}/{rel}', exist_ok=True)
+        rate = subprocess.run(['ffprobe', '-v', 'error', '-select_streams', 'v:0', '-show_entries', 'stream=r_frame_rate', '-of', 'csv=p=0', src],
+                              capture_output=True, text=True).stdout.strip() or '30/1'
+        fps = min(30.0, float(Fraction(rate)))
+        subprocess.run(['ffmpeg', '-nostdin', '-v', 'error', '-ss', str(c.get('at', 0)), '-t', str(c.get('len', 3.6)), '-i', src,
+                        '-vf', f'fps={fps:.3f},scale=1120:-2', '-q:v', '3', f'{A}/{rel}/f_%03d.jpg'], check=True)
+        n = len([f for f in os.listdir(f'{A}/{rel}') if f.endswith('.jpg')])
+        clips.setdefault(ch.get('tag'), []).append({'dir': rel, 'n': n, 'fps': round(fps, 3), 'title': c.get('title', ''), 'thumb': c.get('thumb', k)})
+        print(f'clip {rel}: {n} frames at {fps:g} fps')
+if clips:
+    man['clips'] = clips
 
 
 
@@ -137,6 +159,6 @@ if CFG.get('music'):
     print(f'music: {bpm} bpm, drop at {drop} s, the video starts {start} s into the song')
 
 json.dump(man, open(f'{A}/manifest.json', 'w'), indent=1)
-extra = ', '.join(k for k in ('hero', 'backdrop', 'logo') if k in man)
+extra = ', '.join(k for k in ('hero', 'backdrop', 'logo', 'portrait') if k in man)
 print(f'{len(cards)} card pictures' + (f' + {extra}' if extra else '') +
       ('' if len(cards) >= 8 else f' (fewer than 8: built-in UI cards fill the rest)'))
